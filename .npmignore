@@ -1,0 +1,19 @@
+# Test files
+test.js
+*.test.js
+
+# Development files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies (users will install these)
+node_modules/
+
+# Git
+.git/
+.gitignore
