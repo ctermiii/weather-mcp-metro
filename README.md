@@ -2,6 +2,10 @@
 
 基于 Open-Meteo API 的 MCP (Model Context Protocol) 天气服务器，为 LLM 大模型提供实时天气查询功能。
 
+<a href="https://glama.ai/mcp/servers/@ctermiii/weather-mcp-metro">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ctermiii/weather-mcp-metro/badge" alt="Weather Server MCP server" />
+</a>
+
 ## 功能特性
 
 - 支持中英文城市名称查询
